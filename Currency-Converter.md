@@ -1,7 +1,7 @@
 **************Currency Converter Project**************
 ***
 
-**************Table of Contents**************
+**Table of Contents**
 
 •	Project Description
 
