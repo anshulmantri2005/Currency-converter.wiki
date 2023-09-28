@@ -14,9 +14,7 @@
 ******Project Description******
 
 The Currency Converter Python GUI Project is a user-friendly desktop application built using Python. It enables users to effortlessly convert between 
-
 different currencies with real-time exchange rates. The intuitive graphical interface makes it easy for users to input amounts, select currencies, and 
-
 view instant conversions, providing a quick and convenient tool for managing currency exchanges.
 
 ********Installation********
