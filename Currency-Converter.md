@@ -43,7 +43,9 @@ Open the project directory in your preferred code editor.
 
 _This project was developed by a team of Two dedicated individuals, each contributing to different aspects of the project:_
 
-Madhav Madan: Implemented the Python logic, Design, Get a historic data from the last 90 days and API for the Currency converter project.
+Madhav Madan:
+ Implemented the Python logic, Design, Get a historic data from the last 90 days and API for the Currency converter project.
 
-Anshul Mantri: Responsible for INR strength list, Review of this project, Creating GUI.
+Anshul Mantri:
+ Responsible for INR strength list, Review of this project, Creating GUI.
 
